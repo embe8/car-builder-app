@@ -2,6 +2,8 @@
 
 A modern React-based web application for browsing, configuring, and customizing vehicles with real-time pricing and payment estimation features.
 
+- [React Automobile Builder Web Application](https://auto-builder.eebon.com/) - click to see deployed app
+
 ## Database Schema
 
 ![Database Schema](docs/supabase-schema.png)
